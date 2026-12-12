@@ -1378,3 +1378,18 @@ a:hover {
   color: var(--muted, #5b6b82);
   font-size: var(--fs-small, 0.9rem);
 }
+
+/* Team: name with the role underneath, contributions beside them */
+.member-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.members .member-role {
+  margin: 0;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--slate);
+}
