@@ -130,10 +130,10 @@
         <h2 id="setting-title">The setting: lunch between classes</h2>
         <p>Lunch at UCSD happens in the gaps between classes, across dining halls spread over the colleges: 64 Degrees, Canyon Vista, Sixth, Pines, OceanView, Ventanas, Foodworx, The Bistro and Seventh Market. The people you'd eat with are classmates, roommates and friends from your college, each on a different schedule. A plan has to come together in minutes, not days.</p>
         <p>That makes lunch an unusual social setting for an app. The stakes are low, since it's one meal, but asking still carries a small social risk: nobody wants to be the person whose “anyone free?” gets no reply. And the decision is shared, since two people with different tastes and allergies have to land on one place.</p>
-        <div class="todo">
-          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-          <p><strong>Fill in:</strong> a photo of the setting (a dining hall at lunch, or your testing room) to visualize the social context.</p>
-        </div>
+        <figure class="setting-photo">
+          <img src="img/setting-testing.jpg" width="1600" height="1200" loading="lazy" alt="A student sitting at a dining table, looking down at Cravd's Home screen on his phone, which greets him with 'Hungry, Eric?'" />
+          <figcaption>A tester opening Cravd at the table. The moment we design for: hungry, phone in hand, deciding whether to ask someone to eat.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -316,7 +316,7 @@
     Feedback from Round 1 highlighted three important areas
     for improvement: making Blend more visible, allowing
     friends to choose different dishes at the same
-    restaurant, and improving the overall user experience.
+    dining hall, and improving the overall user experience.
   </p>
 
   <p>
@@ -378,7 +378,7 @@
     Participants logged in using different student
     profiles, explored campus dining options, and
     used Blend to compare their food preferences.
-    They worked together to choose a restaurant,
+    They worked together to choose a dining hall,
     selected different dishes based on their
     individual preferences, and coordinated their
     meal through invitations.
@@ -457,7 +457,7 @@
 <p>
   During our Week 10 testing session, participants worked in groups
   of three or more to coordinate a shared dining experience. They
-  explored food preferences, used Blend to find a restaurant that
+  explored food preferences, used Blend to find a dining hall dish that
   accommodated everyone's tastes, selected different dishes, and
   sent or responded to lunch invitations. Most participants
   completed these guided tasks without major difficulty. However, our instructions did not specifically ask participants
@@ -487,7 +487,7 @@
 
 <p>
   In Round 2, students worked in groups of three or more to compare
-  food preferences, choose a shared restaurant, and coordinate
+  food preferences, choose a shared dining hall, and coordinate
   invitations. These activities demonstrated how Cravd could
   support a small group of friends, but they did not establish
   whether students would independently recruit friends or return
@@ -595,17 +595,19 @@
         <div class="media-grid">
           <div class="media-item" id="video">
             <h3>Recorded talk</h3>
-            <div class="todo todo-frame">
-              <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m8 5 11 7-11 7Z"/></svg>
-              <p><strong>Fill in:</strong> paste the public video link (YouTube or Google Drive) and it gets embedded here.</p>
+            <div class="media-frame media-frame-video">
+              <video controls preload="metadata" playsinline poster="img/cravd-talk-poster.jpg">
+                <source src="assets/cravd-talk.mp4" type="video/mp4" />
+                Your browser can't play this video. <a href="assets/cravd-talk.mp4">Download the talk</a>.
+              </video>
             </div>
           </div>
           <div class="media-item" id="slides">
             <h3>Final slides</h3>
-            <div class="todo todo-frame">
-              <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3M8 20h8"/></svg>
-              <p><strong>Fill in:</strong> paste the Google Slides link (shared as “Anyone with the link can view”) and it gets embedded here.</p>
+            <div class="media-frame media-frame-slides">
+              <iframe loading="lazy" src="https://www.canva.com/design/DAHddjCZnRU/br1GykSNGLa0UUSKf6t4UQ/view?embed" title="Cravd Phase 4 final presentation slides" allowfullscreen allow="fullscreen"></iframe>
             </div>
+            <p class="media-link"><a href="https://www.canva.com/design/DAHddjCZnRU/br1GykSNGLa0UUSKf6t4UQ/view?utm_content=DAHddjCZnRU&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Open the slides in Canva</a></p>
           </div>
         </div>
       </div>
@@ -616,22 +618,26 @@
       <div class="wrap narrow">
         <h2 id="team-title">Team Cravd</h2>
         <p>As a team we chose the concept, ran both prototyping sessions and wrote the final deck together. Below are each person's contributions, with the code drawn from our commit history.</p>
-        <ul class="members">
+          <ul class="members">
           <li>
             <h3>Hernany Torres</h3>
-            <p>Set up the app skeleton and the class demo flow (onboarding, Active now on Home, collaborative meal posts, real dining hall dishes, friend activity). Built separate plates, Blend entry points and demo reset tools, then led the Week 10 redesign and the fairer Blend scoring. Also built and hosted this case-study site.</p>
+            <p class="small"><strong>Project lead and lead developer</strong></p>
+            <p>Organized the project and built both the Cravd app and this case-study site end to end, front end and back end, including the Firebase setup and hosting, and integrated each teammate's features into the app. Created the app's foundation and class demo flow (onboarding, Active now, collaborative meal posts, real dining hall dishes, and friend activity). Added separate plates, Blend entry points, and demo reset tools, then led the Week 10 redesign and the fairer Blend scoring.</p>
           </li>
           <li>
             <h3>Sneha Kuppili</h3>
-            <p>Built messaging and invite responses, the animated Blend loading screen and its layout, and the shared color and type variables behind the app's look. Led the preliminary research, co-wrote the Round 1 feedback form with Juan, and wrote the presentation script.</p>
+            <p class="small"><strong>Research and presentation lead</strong></p>
+            <p>Built messaging and invite responses, the animated Blend loading screen, and the shared color and type styles behind the app's look. Led the preliminary research, co-wrote the Round 1 feedback form with Juan, and wrote the presentation script.</p>
           </li>
           <li>
             <h3>Anushka Joshi</h3>
-            <p>Built profile flavor words, the photo strip, and the favorites visibility toggle, then redesigned the Profile and Friends pages — new hero layout, review tabs, allergy-warn chips, a status panel for marking yourself free, and cleaner empty states throughout.</p>
+            <p class="small"><strong>Profile and Friends design</strong></p>
+            <p>Built profile flavor words, the photo strip, and the favorites visibility toggle, then redesigned the Profile and Friends pages with a new hero layout, review tabs, allergy-warning chips, a "mark yourself free" status panel, and cleaner empty states.</p>
           </li>
           <li>
             <h3>Juan Vasquez</h3>
-            <p>Developed Cravd's Friends and Explore features, including friend management, food browsing, student reviews, suggested meals, and search filters. Helped shift the project's focus from food reviews to coordinating lunch with friends. Prepared research slides and Phase 3 presentation materials, and documented findings from both evaluation rounds for the portfolio.</p>
+            <p class="small"><strong>Friends, Explore, and evaluation</strong></p>
+            <p>Developed the Friends and Explore features, including friend management, food browsing, student reviews, suggested meals, and search filters. Helped shift the project's focus from food reviews to coordinating lunch with friends, prepared the research slides and Phase 3 presentation materials, and documented findings from both evaluation rounds.</p>
           </li>
         </ul>
       </div>
